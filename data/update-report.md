@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-11-28T08:40:00.764Z
+Generated at: 2026-11-29T08:17:18.883Z
 
 ## Summary
 
@@ -52,7 +52,7 @@ Generated at: 2026-11-28T08:40:00.764Z
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
 - Kimi / api-pricing: HTTP 200, 44302 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 35 chars, parser=none
-- MiniMax / pricing-overview: HTTP 200, 111279 chars, parser=none
+- MiniMax / pricing-overview: HTTP 200, 111283 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 759 chars, parser=none
 - 美团 LongCat / official-entry: HTTP 200, 4059 chars, parser=none
 - 美团 LongCat / api-docs: HTTP 200, 2345 chars, parser=none

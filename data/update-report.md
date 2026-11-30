@@ -1,13 +1,13 @@
 # Official Price Update Report
 
-Generated at: 2026-11-29T08:17:18.883Z
+Generated at: 2026-11-30T09:25:45.181Z
 
 ## Summary
 
 - Sources checked: 20
 - Parsed API models: 0
 - Parsed plans: 0
-- Review items: 24
+- Review items: 25
 - Fetch failures: 3
 
 ## Parsed Plans
@@ -43,6 +43,7 @@ Generated at: 2026-11-29T08:17:18.883Z
 - [high] 百度千帆 / parse-failed: 抓取成功，但未能从官方页面解析 Coding Plan Lite/Pro 的完整价格或上下文信息。 (https://cloud.baidu.com/product/codingplan.html)
 - [medium] 腾讯云 / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://cloud.tencent.com/act/pro/tokenplan)
 - [high] 京东云 / fetch-failed: 无法抓取官方来源：HTTP 500 (https://developer.jdcloud.com/topics/4467)
+- [medium] 讯飞星火 / source-changed: 官方来源内容发生变化，已尝试结构化解析，请人工抽查。 (https://www.xfyun.cn/doc/spark/CodingPlan.html#四、套餐与计费)
 - [high] 讯飞星火 / parse-failed: 抓取成功，但未能从官方页面解析 4.2 焕新版 Coding Plan 的完整价格或上下文信息。 (https://www.xfyun.cn/doc/spark/CodingPlan.html#四、套餐与计费)
 
 ## Source Health
@@ -50,9 +51,9 @@ Generated at: 2026-11-29T08:17:18.883Z
 - DeepSeek / api-pricing: HTTP 200, 2131 chars, parser=deepseekPricing
 - 智谱 AI / api-pricing: HTTP 200, 125 chars, parser=none
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
-- Kimi / api-pricing: HTTP 200, 44302 chars, parser=none
+- Kimi / api-pricing: HTTP 200, 44298 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 35 chars, parser=none
-- MiniMax / pricing-overview: HTTP 200, 111283 chars, parser=none
+- MiniMax / pricing-overview: HTTP 200, 112147 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 759 chars, parser=none
 - 美团 LongCat / official-entry: HTTP 200, 4059 chars, parser=none
 - 美团 LongCat / api-docs: HTTP 200, 2345 chars, parser=none
@@ -66,4 +67,4 @@ Generated at: 2026-11-29T08:17:18.883Z
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
 - 腾讯云 / token-plan: HTTP 200, 3463 chars, parser=none
 - 京东云 / code-plan: HTTP 500, 91 chars, parser=jdcloudCodingPlan
-- 讯飞星火 / code-plan: HTTP 200, 16713 chars, parser=xfyunCodingPlan
+- 讯飞星火 / code-plan: HTTP 200, 16771 chars, parser=xfyunCodingPlan

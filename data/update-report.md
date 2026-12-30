@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-12-29T07:53:10.650Z
+Generated at: 2026-12-30T07:36:06.038Z
 
 ## Summary
 
@@ -60,8 +60,8 @@ Generated at: 2026-12-29T07:53:10.650Z
 - 小米 MiMo / token-plan-subscription: HTTP 404, 37 chars, parser=mimoTokenPlan
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
-- 阿里百炼 / model-release: HTTP 200, 14421 chars, parser=none
-- 阿里百炼 / api-pricing: HTTP 200, 94923 chars, parser=none
+- 阿里百炼 / model-release: HTTP 200, 14357 chars, parser=none
+- 阿里百炼 / api-pricing: HTTP 200, 95521 chars, parser=none
 - 阿里百炼 / code-plan: HTTP 200, 3695 chars, parser=none
 - 阿里百炼 / token-plan: HTTP 200, 6533 chars, parser=aliyunTokenPlan
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
